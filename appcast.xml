@@ -3,14 +3,14 @@
     <channel>
         <title>Vedabyte AI</title>
         <item>
-            <title>Version 0.4.2</title>
-            <pubDate>Mon, 30 Nov 2026 20:02:48 +0000</pubDate>
-            <sparkle:version>4</sparkle:version>
-            <sparkle:shortVersionString>0.4.2</sparkle:shortVersionString>
+            <title>Version 0.4.3</title>
+            <pubDate>Mon, 30 Nov 2026 20:19:05 +0000</pubDate>
+            <sparkle:version>5</sparkle:version>
+            <sparkle:shortVersionString>0.4.3</sparkle:shortVersionString>
             <enclosure
-                url="https://github.com/Jeremyscell82/vedabyte-ai-releases/releases/download/v0.4.2/VedabyteAI-0.4.2.dmg"
-                sparkle:edSignature="yvex1DFJY+v/BGlv/dspcuj+NlxLoEJkLauxaVhFWjZ/Vum8NJUFXG4rOBl+QvOeQbqtVUgcYhtK3Mf1qm5FDw=="
-                length="15208050"
+                url="https://github.com/Jeremyscell82/vedabyte-ai-releases/releases/download/v0.4.3/VedabyteAI-0.4.3.dmg"
+                sparkle:edSignature="ac/WQh7f3B4wrmmPdPrqAhICBmqz/mYY+zKrEwmNGIGX1Fgd/quWcaXgYmD9ovhSOYi0Ra4jMxCa5Y7CegMHAQ=="
+                length="15207332"
                 type="application/octet-stream" />
         </item>
     </channel>
